@@ -34,6 +34,7 @@ export default async function ExperiencePage({ params }: ExperiencePageProps) {
           <div><dt>Role</dt><dd>{experience.role}</dd></div>
           <div><dt>Based in</dt><dd>{experience.location}</dd></div>
           <div><dt>Started</dt><dd>{experience.date}</dd></div>
+          {experience.status && <div><dt>Status</dt><dd>{experience.status}</dd></div>}
         </dl>
         {experience.liveUrl && <a className="quiet-link visit-link" href={experience.liveUrl} target="_blank" rel="noopener noreferrer">Visit app <ArrowRightIcon aria-hidden="true" /></a>}
       </header>
@@ -44,8 +45,14 @@ export default async function ExperiencePage({ params }: ExperiencePageProps) {
           ))}
         </section>
       )}
+      {experience.problem && (
+        <section className="detail-section" aria-labelledby="problem-title">
+          <h2 id="problem-title">The problem</h2>
+          <div className="prose">{experience.problem.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
+        </section>
+      )}
       <section className="detail-section" aria-labelledby="story-title">
-        <h2 id="story-title">What it took</h2>
+        <h2 id="story-title">{experience.descriptionTitle ?? "What it took"}</h2>
         <div className="prose">{experience.description.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
       </section>
       <section className="detail-section" aria-labelledby="contribution-title">

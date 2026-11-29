@@ -5,9 +5,11 @@ import { SiteFooter } from "@/components/site-chrome";
 import styles from "./home.module.css";
 
 const selectedWork = [
-  { name: "Ryvalise", slug: "ryvalise", description: "Competitive intelligence that turns competitor changes into useful briefs." },
-  { name: "Kitt Medical", slug: "kitt-medical", description: "Software supporting emergency allergy response in schools and businesses." },
-  { name: "FeedbackLoop", slug: "feedbackloop", description: "Feedback and roadmaps. Built at 15, grew to 700 users, then acquired." },
+  { name: "Kitt Medical", href: "/experience/kitt-medical", description: "The platform UK schools and venues use to manage emergency allergy kits and staff training." },
+  { name: "Wumbles", href: "/mobile-apps#wumbles", description: "Conversation cards for couples, friends and family, now on iPhone." },
+  { name: "Ryvalise", href: "/experience/ryvalise", description: "Competitive intelligence that turns competitor changes into useful briefs." },
+  { name: "Wandwick", href: "/mobile-apps#wandwick", description: "Short, true stories from history, science and culture. Live on the App Store." },
+  { name: "FeedbackLoop", href: "/experience/feedbackloop", description: "Feedback and roadmaps. Grew to 700 users, then acquired." },
 ];
 
 export default function Home() {
@@ -42,8 +44,8 @@ export default function Home() {
             <h2 id="work-title" className={styles.sectionTitle}>A few things I&apos;ve built</h2>
             <ul className={styles.projects}>
               {selectedWork.map((project) => (
-                <li key={project.slug}>
-                  <a className={styles.project} href={`/experience/${project.slug}`}>
+                <li key={project.href}>
+                  <a className={styles.project} href={project.href}>
                     <p><span className={styles.projectName}>{project.name}.</span>{" "}{project.description}</p>
                     <ArrowRightIcon className={styles.arrow} aria-hidden="true" />
                   </a>

@@ -69,6 +69,7 @@
   .hero-peek { grid-template-columns: repeat(3, 1fr); height: 220px; }
   .hero-peek img:nth-child(4) { display: none; }
 }
+.app-section { scroll-margin-top: 32px; }
 .app-heading { display: flex; align-items: center; gap: 18px; margin-bottom: 20px; }
 .app-heading h2 { margin-bottom: 2px !important; }
 .app-icon { width: 64px; height: 64px; border-radius: 15px; }

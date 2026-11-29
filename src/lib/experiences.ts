@@ -14,9 +14,12 @@ export type Experience = {
   company: string;
   location: string;
   date: string;
+  status?: string;
   category: string;
   showOnHomepage?: boolean;
   summary: string;
+  problem?: string[];
+  descriptionTitle?: string;
   description: string[];
   highlights: string[];
   techStack: string[];
@@ -28,12 +31,69 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
+    slug: "kitt-medical",
+    role: "Full Stack Software Engineer",
+    company: "Kitt Medical",
+    location: "UK",
+    date: "August 2025",
+    category: "Client work / Healthcare SaaS",
+    summary:
+      "Full-stack engineering for Kitt Medical, the UK platform schools and venues use to manage their emergency allergy kits and staff training.",
+    problem: [
+      "Schools and venues that keep emergency adrenaline pens need every kit in date, staff trained to use them, and a record of that training.",
+      "Kitt Medical supplies the kits and the software around them, so venue administrators can manage kits, staff, training records and certificates in one place.",
+    ],
+    descriptionTitle: "What I built",
+    description: [
+      "I work across the whole product: the Next.js frontend, the Node.js, Express and TypeScript backend on MySQL with TypeORM, and the integrations that connect it to the rest of the business.",
+      "That covers venue administration, staff training, training records, certificates and reminders, plus a team dashboard for medication restocking, scheduled jobs and internal customer tooling.",
+      "The platform syncs with Monday.com, connects to Typeform, sends transactional emails and reminders through MailerSend, and handles Meta Ads and Google Ads attribution.",
+      "Production data changes run as scripts that dry-run first, take a backup and can be undone. Every release is tested on staging before it reaches production.",
+    ],
+    highlights: [
+      "Venue administration, staff training, training records and certificates",
+      "Automated reminders and MailerSend transactional emails",
+      "Medication-restocking dashboard for the operations team",
+      "Monday.com sync and Typeform integrations",
+      "Meta Ads and Google Ads attribution",
+      "Scheduled jobs and customer support tooling",
+      "Dry-run-first data scripts with backups and undo",
+      "Releases tested on staging before production",
+    ],
+    techStack: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MySQL",
+      "TypeORM",
+      "Tailwind CSS",
+      "Vercel",
+      "Krystal Server",
+      "GitHub Actions",
+      "Monday API",
+      "Typeform API",
+      "MailerSend",
+      "Meta Ads",
+      "Google Ads",
+    ],
+    gallery: [
+      {
+        src: "/experience/kitt-medical/todo-dashboard.png",
+        label: "Kitt Medical task dashboard for medication restocking",
+        width: 1915,
+        height: 874,
+        browserLabel: "Kitt Medical / Team dashboard",
+      },
+    ],
+  },
+  {
     slug: "ryvalise",
     liveUrl: "https://ryvalise.com",
     role: "Founder",
     company: "Ryvalise",
     location: "Casablanca",
-    date: "August 1, 2026",
+    date: "August 2026",
     category: "Competitive Intelligence SaaS",
     galleryLayout: "grid",
     galleryUniformSize: false,
@@ -82,60 +142,12 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    slug: "kitt-medical",
-    role: "Full Stack Software Engineer",
-    company: "Kitt Medical",
-    location: "UK",
-    date: "August 1, 2025",
-    category: "Healthcare SaaS / Full Stack Engineering",
-    summary:
-      "Full-stack engineering for Kitt Medical, a UK healthcare platform for allergy response in schools and businesses.",
-    description: [
-      "Kitt combines emergency adrenaline pens, staff training, incident reporting, and operational software in one subscription platform.",
-      "I shipped product features, backend systems, frontend surfaces, third-party integrations, attribution, customer tooling, and workflow automation.",
-      "The software supports emergency allergy response across schools and businesses.",
-    ],
-    highlights: [
-      "Full-stack product features across frontend and backend",
-      "Node.js, TypeScript, TypeORM, and MySQL backend work",
-      "Next.js frontend development",
-      "Monday.com, Typeform, and CRM integrations",
-      "Meta Ads and Google Ads attribution",
-      "Customer tooling, production debugging, and workflow automation",
-      "Software for emergency allergy response",
-    ],
-    techStack: [
-      "Next.js",
-      "TypeScript",
-      "MySQL",
-      "TypeORM",
-      "Krystal Server",
-      "Vercel",
-      "Git",
-      "GitHub",
-      "Tailwind CSS",
-      "Node.js",
-      "Express.js",
-      "GitHub Actions",
-      "Monday API",
-      "Typeform API",
-    ],
-    gallery: [
-      {
-        src: "/experience/kitt-medical/todo-dashboard.png",
-        label: "Kitt Medical task dashboard for medication restocking",
-        width: 1915,
-        height: 874,
-        browserLabel: "Kitt Medical / Team dashboard",
-      },
-    ],
-  },
-  {
     slug: "shortmagic-ai",
     role: "Co-founder",
     company: "Shortmagic.ai (AI SaaS)",
     location: "Casablanca",
-    date: "April 7, 2024",
+    date: "April 2024",
+    status: "No longer live",
     category: "AI SaaS",
     summary:
       "AI SaaS that turns prompts and source material into short-form content workflows.",
@@ -186,10 +198,10 @@ export const experiences: Experience[] = [
     role: "Founder",
     company: "FeedbackLoop (Acquired)",
     location: "Casablanca",
-    date: "Jan 10, 2024",
+    date: "January 2024",
     category: "B2B Web App",
     summary:
-      "Built when I was 15, FeedbackLoop scaled to 700 users as a product for prioritizing feedback and publishing transparent roadmaps.",
+      "FeedbackLoop scaled to 700 users as a product for prioritizing feedback and publishing transparent roadmaps.",
     description: [
       "FeedbackLoop collected requests, helped teams prioritize them, and published public roadmaps.",
       "I built the product and handled marketing, blog content, SEO, and distribution.",
@@ -199,7 +211,7 @@ export const experiences: Experience[] = [
       "Feedback collection for B2B teams",
       "Feature prioritization and public roadmaps",
       "Marketing, blog, SEO, and distribution",
-      "Built at 15; scaled to 700 users",
+      "Scaled to 700 users",
       "Built, launched, and acquired",
     ],
     techStack: [
@@ -235,17 +247,17 @@ export const experiences: Experience[] = [
     role: "Co-founder",
     company: "TagU (B2B SaaS)",
     location: "Casablanca",
-    date: "April 20, 2023",
+    date: "April 2023",
     category: "B2B SaaS",
     summary:
-      "B2B SaaS for async collaboration and team workflows, built at 15 with four friends.",
+      "B2B SaaS for async collaboration and team workflows, built with four friends.",
     description: [
       "TagU combined team workspaces, collaboration features, a browser extension, and subscriptions.",
       "I built the landing page, extension frontend, backend features, workspace flows, settings, and payment logic.",
       "It was an end-to-end product build rather than a marketing site alone.",
     ],
     highlights: [
-      "Built at 15 with four friends",
+      "Built with four friends",
       "Next.js and Tailwind CSS landing page on Vercel",
       "React and Tailwind CSS extension frontend",
       "Supabase backend features",

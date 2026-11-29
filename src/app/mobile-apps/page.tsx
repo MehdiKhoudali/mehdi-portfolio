@@ -5,7 +5,6 @@ import { ArrowRightIcon, EnvelopeClosedIcon } from "@radix-ui/react-icons";
 export const metadata: Metadata = {
   title: "I build mobile apps - Mehdi Khoudali",
   description: "Mehdi Khoudali designs, builds and launches mobile apps.",
-  robots: { index: false, follow: false },
 };
 
 const contactUrl = "mailto:mehdikhoudalpro@gmail.com?subject=Mobile%20app%20project";
@@ -25,8 +24,9 @@ const apps = [
   },
   {
     name: "Wumbles",
-    status: "Coming soon",
+    status: "Live on the App Store",
     icon: "/apps/wumbles/icon.png",
+    url: "https://apps.apple.com/us/app/wumbles-deep-questions/id6832095577",
     summary: "Conversation cards for couples, friends and family.",
     screenshots: ["01-talk", "02-packs", "03-names", "04-friends", "05-deeper", "06-share"],
   },
@@ -49,7 +49,7 @@ export default function MobileAppsPage() {
         </div>
       </header>
       {apps.map((app) => (
-        <section className="detail-section" aria-labelledby={`${app.name}-title`} key={app.name}>
+        <section className="detail-section app-section" id={app.name.toLowerCase()} aria-labelledby={`${app.name}-title`} key={app.name}>
           <div className="app-heading">
             <Image className="app-icon" src={app.icon} alt="" width={64} height={64} />
             <div>
