@@ -1,0 +1,82 @@
+[
+ {
+  "id": "7302110115107261742",
+  "hook": "modern day drama???",
+  "source": "text",
+  "format": "Text on screen",
+  "angle": "Curiosity",
+  "score": 2,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7195636162273250606",
+  "hook": "the fact is",
+  "source": "text",
+  "format": "Slideshow",
+  "angle": "Curiosity",
+  "score": 1,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "6786193431682206981",
+  "hook": "Here is the difference between Keto and Paleo!",
+  "source": "caption",
+  "format": "Talking head",
+  "angle": "Tutorial",
+  "score": 3,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "6890966718508764418",
+  "hook": "Oh snap: you can eat this and still lose weight?",
+  "source": "caption",
+  "format": "Talking head",
+  "angle": "Curiosity",
+  "score": 4,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7496523155444387077",
+  "hook": "i pull up to chem final",
+  "source": "text",
+  "format": "Slideshow",
+  "angle": "Humor",
+  "score": 3,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7501740109574802694",
+  "hook": "Bro who didn't study",
+  "source": "text",
+  "format": "Slideshow",
+  "angle": "Humor",
+  "score": 3,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7128018627688811782",
+  "hook": "3 Spanish words with NO English translation",
+  "source": "text",
+  "format": "Talking head",
+  "angle": "Curiosity",
+  "score": 4,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7529130024914488609",
+  "hook": "It's not almond. It's almond.",
+  "source": "spoken",
+  "format": "Talking head",
+  "angle": "Tutorial",
+  "score": 3,
+  "english": true,
+  "note": ""
+ }
+]

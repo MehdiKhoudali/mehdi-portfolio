@@ -1,0 +1,82 @@
+[
+ {
+  "id": "7617910237609151757",
+  "hook": "Are you an Aries throwing a birthday party? We wanna help!!!",
+  "source": "text",
+  "format": "Text on screen",
+  "angle": "Curiosity",
+  "score": 4,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7665422416918744350",
+  "hook": "Are you a Leo celebrating your birthday? Let us help!",
+  "source": "text",
+  "format": "Text on screen",
+  "angle": "Curiosity",
+  "score": 3,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7564479307549084950",
+  "hook": "Me going for a pr...",
+  "source": "text",
+  "format": "Meme",
+  "angle": "Humor",
+  "score": 2,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7563708235627187478",
+  "hook": "Going to the gym for fun",
+  "source": "text",
+  "format": "Meme",
+  "angle": "Aesthetic",
+  "score": 2,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7522898236768668942",
+  "hook": "That will actually help you pass nursing school",
+  "source": "text",
+  "format": "Talking head",
+  "angle": "Tutorial",
+  "score": 4,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7362288905506327851",
+  "hook": "Why can't I ever submit an essay without getting it graded by AI first",
+  "source": "text",
+  "format": "Screen recording",
+  "angle": "Relatable pain",
+  "score": 4,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7105354641054895402",
+  "hook": "he just gets it",
+  "source": "caption",
+  "format": "Product demo",
+  "angle": "Relationship",
+  "score": 2,
+  "english": true,
+  "note": ""
+ },
+ {
+  "id": "7316309043365055774",
+  "hook": "Crying because my mom asked the whole fam to get this together",
+  "source": "text",
+  "format": "Talking head",
+  "angle": "Relationship",
+  "score": 4,
+  "english": true,
+  "note": ""
+ }
+]

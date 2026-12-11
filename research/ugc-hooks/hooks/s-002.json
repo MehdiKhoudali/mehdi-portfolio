@@ -1,0 +1,10 @@
+[
+ {"id": "7696835176260750622", "hook": "Which one would you choose?", "source": "caption", "format": "Text on screen", "angle": "Curiosity", "score": 2, "english": true, "note": "Cover shows app icons with no readable hook."},
+ {"id": "7699410093049203998", "hook": "i told my ai i had no reason to cry and his response…", "source": "caption", "format": "Screen recording", "angle": "Story", "score": 4, "english": true, "note": "Cover is a chat screen; hook is in the caption."},
+ {"id": "7703866832377105694", "hook": "Which one is your favorite?", "source": "caption", "format": "Text on screen", "angle": "Curiosity", "score": 2, "english": true, "note": "Cover word Favorite is stylized; caption is the question."},
+ {"id": "7688347199587061022", "hook": "What will happen when Chai meets Tokomi?", "source": "caption", "format": "Skit", "angle": "Curiosity", "score": 3, "english": true, "note": "Cover shows manga panel with Yeah! Let's go!"},
+ {"id": "7687173253068049694", "hook": "POV: you opened Tokomi and he was waiting for you", "source": "caption", "format": "POV", "angle": "Relationship", "score": 3, "english": true, "note": "Cover is a lock screen with no hook text."},
+ {"id": "7715730851476114718", "hook": "Four Seasons and Meimei", "source": "caption", "format": "Meme", "angle": "Humor", "score": 1, "english": true, "note": "Snow leopard meme, no app hook."},
+ {"id": "7705253621688028447", "hook": "Which one is your favorite?", "source": "caption", "format": "Text on screen", "angle": "Curiosity", "score": 2, "english": true, "note": "Cover shows only the word CAMERA."},
+ {"id": "7706422718249454879", "hook": "me on c.ai running away after every argument", "source": "text", "format": "Meme", "angle": "Humor", "score": 3, "english": true, "note": "Spoken line is Why are you doing this? Because I want attention."}
+]

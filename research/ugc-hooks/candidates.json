@@ -1,0 +1,1127 @@
+[
+ {
+  "handle": "calai",
+  "app": "Cal AI",
+  "category": "health",
+  "type": "official",
+  "confidence": "high",
+  "source": "https://stormy.ai/blog/cal-ai-tiktok-marketing-playbook",
+  "why": "Cal AI official, UGC-driven calorie tracker with huge TikTok reach"
+ },
+ {
+  "handle": "umax",
+  "app": "Umax",
+  "category": "social",
+  "type": "official",
+  "confidence": "high",
+  "source": "https://stormy.ai/blog/cal-ai-tiktok-marketing-playbook",
+  "why": "Looksmaxxing app, same founder as Cal AI, UGC/skits"
+ },
+ {
+  "handle": "rizzgpt",
+  "app": "Rizz",
+  "category": "dating",
+  "type": "official",
+  "confidence": "medium",
+  "source": "https://superscale.ai/learn/tiktok-ugc-strategy-how-to-go-viral-for-your-app-in-2025/",
+  "why": "Rizz app, thread claims 550M views across 15+ accounts"
+ },
+ {
+  "handle": "opalapp",
+  "app": "Opal",
+  "category": "productivity",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "Screen-time blocker, creator-style TikToks"
+ },
+ {
+  "handle": "biblechat",
+  "app": "Bible Chat",
+  "category": "faith",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "Bible Chat app, faith UGC and talking-head"
+ },
+ {
+  "handle": "speak",
+  "app": "Speak",
+  "category": "language",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "Language app with founder/creator content"
+ },
+ {
+  "handle": "finchapp",
+  "app": "Finch",
+  "category": "health",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "Self-care pet app, cozy relatable posts"
+ },
+ {
+  "handle": "headway.app",
+  "app": "Headway",
+  "category": "education",
+  "type": "official",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Book summary app; official account low views, heavy creator wave"
+ },
+ {
+  "handle": "get_imprint",
+  "app": "Imprint",
+  "category": "education",
+  "type": "official",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Visual learning app, official + paid creator wave"
+ },
+ {
+  "handle": "riseapp",
+  "app": "Rise",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Sleep/energy app"
+ },
+ {
+  "handle": "flotracker",
+  "app": "Flo",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Period tracker, creator content"
+ },
+ {
+  "handle": "locketcamera",
+  "app": "Locket",
+  "category": "social",
+  "type": "official",
+  "confidence": "medium",
+  "source": "https://superscale.ai/learn/tiktok-ugc-strategy-how-to-go-viral-for-your-app-in-2025/",
+  "why": "Locket, thread: 26 ambassador accounts"
+ },
+ {
+  "handle": "amo.app",
+  "app": "Amo",
+  "category": "social",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Social app, Gen Z UGC style"
+ },
+ {
+  "handle": "partiful",
+  "app": "Partiful",
+  "category": "social",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "Event invite app, viral organic"
+ },
+ {
+  "handle": "pictureth.is",
+  "app": "PictureThis",
+  "category": "education",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Plant ID app, UGC videos"
+ },
+ {
+  "handle": "photoroom",
+  "app": "Photoroom",
+  "category": "photo",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "Photo editing, creator tutorials"
+ },
+ {
+  "handle": "structured.app",
+  "app": "Structured",
+  "category": "productivity",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Daily planner, productivity talking-head"
+ },
+ {
+  "handle": "tiimo.app",
+  "app": "Tiimo",
+  "category": "productivity",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "ADHD planner, creator-led"
+ },
+ {
+  "handle": "ladder.fitness",
+  "app": "Ladder",
+  "category": "fitness",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Strength training app, coach UGC"
+ },
+ {
+  "handle": "hevyapp",
+  "app": "Hevy",
+  "category": "fitness",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "Workout tracker, gym creators"
+ },
+ {
+  "handle": "studleyai",
+  "app": "Studley AI",
+  "category": "education",
+  "type": "official",
+  "confidence": "medium",
+  "source": "https://superscale.ai/learn/tiktok-ugc-strategy-how-to-go-viral-for-your-app-in-2025/",
+  "why": "Study app, thread: 55+ ambassador accounts, 98M views"
+ },
+ {
+  "handle": "coconote.app",
+  "app": "Coconote",
+  "category": "education",
+  "type": "official",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "AI notes app, student UGC, 24M-view reels"
+ },
+ {
+  "handle": "hyperpolyglot.app",
+  "app": "Hyperpolyglot",
+  "category": "language",
+  "type": "official",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Language app, 3.8M slideshow"
+ },
+ {
+  "handle": "widgetable",
+  "app": "Widgetable",
+  "category": "social",
+  "type": "official",
+  "confidence": "high",
+  "source": "local research",
+  "why": "5.6M-view widget couples app post"
+ },
+ {
+  "handle": "download_widgetable",
+  "app": "Widgetable",
+  "category": "social",
+  "type": "official",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Widgetable second account, 495K views"
+ },
+ {
+  "handle": "sumone.global",
+  "app": "Sumone",
+  "category": "social",
+  "type": "official",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Couples app official, 724K views"
+ },
+ {
+  "handle": "amelia.soulmate",
+  "app": "Sumone",
+  "category": "social",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "4.3M-view couples app post"
+ },
+ {
+  "handle": "alyluvslove",
+  "app": "Candle",
+  "category": "social",
+  "type": "creator",
+  "confidence": "high",
+  "source": "local research",
+  "why": "33.9M-view ad-style couples widget post"
+ },
+ {
+  "handle": "kass.lovesdav",
+  "app": "Candle",
+  "category": "social",
+  "type": "creator",
+  "confidence": "high",
+  "source": "local research",
+  "why": "2.1M-view couples app post"
+ },
+ {
+  "handle": "loverboypez",
+  "app": "Candle",
+  "category": "social",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "825K-view couples app post"
+ },
+ {
+  "handle": "lovessgraceee",
+  "app": "Candle",
+  "category": "social",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "450K-view couples app post"
+ },
+ {
+  "handle": "nenassoul",
+  "app": "Notes app (couples)",
+  "category": "social",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "3.9M-view notes app post"
+ },
+ {
+  "handle": "annamariaach_",
+  "app": "Notes app (couples)",
+  "category": "social",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "5.5M-view notes app post"
+ },
+ {
+  "handle": "itsmadebyjen",
+  "app": "Notes app (couples)",
+  "category": "social",
+  "type": "creator",
+  "confidence": "low",
+  "source": "local research",
+  "why": "2.7M-view post"
+ },
+ {
+  "handle": "coachjv_",
+  "app": "Headway",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "2.6M-view Headway creator post"
+ },
+ {
+  "handle": "alcala.creativo",
+  "app": "Headway",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "286K Headway post"
+ },
+ {
+  "handle": "jaime_higuera",
+  "app": "Headway",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "248K Headway post"
+ },
+ {
+  "handle": "deiv_rivera",
+  "app": "Headway",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "190K Headway post"
+ },
+ {
+  "handle": "superbitesstudios",
+  "app": "Headway",
+  "category": "education",
+  "type": "creator",
+  "confidence": "low",
+  "source": "local research",
+  "why": "165K Headway post"
+ },
+ {
+  "handle": "bookreadai",
+  "app": "BookRead AI",
+  "category": "education",
+  "type": "creator",
+  "confidence": "low",
+  "source": "local research",
+  "why": "86K book-summary app post"
+ },
+ {
+  "handle": "astroscope",
+  "app": "Astroscope",
+  "category": "lifestyle",
+  "type": "creator",
+  "confidence": "low",
+  "source": "local research",
+  "why": "79K post"
+ },
+ {
+  "handle": "luvswallet",
+  "app": "Imprint",
+  "category": "education",
+  "type": "creator",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Paid Imprint post 425K"
+ },
+ {
+  "handle": "veronica.kyle3",
+  "app": "Imprint",
+  "category": "education",
+  "type": "creator",
+  "confidence": "high",
+  "source": "local research",
+  "why": "59K boosted slideshow"
+ },
+ {
+  "handle": "itscourtt28",
+  "app": "Imprint",
+  "category": "education",
+  "type": "creator",
+  "confidence": "high",
+  "source": "local research",
+  "why": "UGC creator, 27K Imprint post"
+ },
+ {
+  "handle": "sophiareadstoomuch",
+  "app": "Imprint",
+  "category": "education",
+  "type": "creator",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Gifted Imprint post, 128K account"
+ },
+ {
+  "handle": "alana.archivess",
+  "app": "Imprint",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Boosted Imprint slideshow, 994 likes"
+ },
+ {
+  "handle": "jessi_mcfly",
+  "app": "Imprint",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Imprint UGC creator"
+ },
+ {
+  "handle": "studywith.evelyn",
+  "app": "study apps (ScrollToStudy)",
+  "category": "education",
+  "type": "creator",
+  "confidence": "high",
+  "source": "local research",
+  "why": "5.7M study app tip post"
+ },
+ {
+  "handle": "iinspogiirly",
+  "app": "app lists",
+  "category": "productivity",
+  "type": "creator",
+  "confidence": "high",
+  "source": "local research",
+  "why": "8.6M 'apps every girl needs' slideshow"
+ },
+ {
+  "handle": "brainysounds",
+  "app": "Brainy",
+  "category": "productivity",
+  "type": "founder",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Own focus music app, 6.6M slideshow"
+ },
+ {
+  "handle": "_sunuo_",
+  "app": "app lists",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "'educated baddie' apps, 1.4M"
+ },
+ {
+  "handle": "josh_haines",
+  "app": "Maclo",
+  "category": "social",
+  "type": "founder",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Lock-screen drama app, 1.7M"
+ },
+ {
+  "handle": "manueltechnology",
+  "app": "indie app",
+  "category": "productivity",
+  "type": "founder",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Indie dev, 1.4M iPhone app slideshow"
+ },
+ {
+  "handle": "dumpxkris",
+  "app": "Somesome",
+  "category": "dating",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Dating app reviews, 1.4M"
+ },
+ {
+  "handle": "dearestnights",
+  "app": "self-improvement apps",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Dark academia apps, 1.3M"
+ },
+ {
+  "handle": "theworkflowguy",
+  "app": "productivity apps",
+  "category": "productivity",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Productivity iPhone apps, 1.2M"
+ },
+ {
+  "handle": "polygstephanie",
+  "app": "Bragi",
+  "category": "language",
+  "type": "creator",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Language app creator, 808K"
+ },
+ {
+  "handle": "lookishapp",
+  "app": "Holiscan",
+  "category": "health",
+  "type": "theme-page",
+  "confidence": "high",
+  "source": "local research",
+  "why": "Skin scan theme page, 578K"
+ },
+ {
+  "handle": "storyweaverkate",
+  "app": "Storytize",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Writing app, 667K"
+ },
+ {
+  "handle": "amandaa.loves",
+  "app": "Coffee Meets Bagel",
+  "category": "dating",
+  "type": "theme-page",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Dating persona, 801K"
+ },
+ {
+  "handle": "pomicy",
+  "app": "Vibehouse",
+  "category": "social",
+  "type": "theme-page",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "641K dating/app list"
+ },
+ {
+  "handle": "michael.dating",
+  "app": "Hunch",
+  "category": "dating",
+  "type": "theme-page",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "12.2M dating persona post"
+ },
+ {
+  "handle": "gymwithsam4",
+  "app": "GymLog AI",
+  "category": "fitness",
+  "type": "theme-page",
+  "confidence": "high",
+  "source": "local research",
+  "why": "4.9M post"
+ },
+ {
+  "handle": "dear_akinaa",
+  "app": "study apps",
+  "category": "education",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "2.1M post"
+ },
+ {
+  "handle": "2lovez",
+  "app": "Tokomi",
+  "category": "social",
+  "type": "theme-page",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "AI chat app, 995K"
+ },
+ {
+  "handle": "somsomwhere",
+  "app": "Sizzle AI",
+  "category": "education",
+  "type": "theme-page",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "528K post"
+ },
+ {
+  "handle": "atlasstudio8",
+  "app": "Poof",
+  "category": "productivity",
+  "type": "founder",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Founder, 429K in 2 weeks"
+ },
+ {
+  "handle": "yuno_app",
+  "app": "Yuno",
+  "category": "education",
+  "type": "official",
+  "confidence": "medium",
+  "source": "local research",
+  "why": "Referenced repeatedly in Lore research"
+ },
+ {
+  "handle": "tryscribe.ink",
+  "app": "Scribe",
+  "category": "productivity",
+  "type": "official",
+  "confidence": "low",
+  "source": "local research",
+  "why": "Appears in local notes"
+ },
+ {
+  "handle": "girlsdating.guide",
+  "app": "Venti AI",
+  "category": "dating",
+  "type": "theme-page",
+  "confidence": "medium",
+  "source": "https://virlo.ai/resources/app-ugc-creators",
+  "why": "257 followers, 1.5M-view Venti AI video"
+ },
+ {
+  "handle": "anna_refeel",
+  "app": "Refeel",
+  "category": "health",
+  "type": "creator",
+  "confidence": "medium",
+  "source": "https://virlo.ai/resources/app-ugc-creators",
+  "why": "Micro-creator for wellness app"
+ },
+ {
+  "handle": "prettyjayde",
+  "app": "wellness apps",
+  "category": "health",
+  "type": "creator",
+  "confidence": "low",
+  "source": "https://virlo.ai/resources/app-ugc-creators",
+  "why": "Micro-creator tracked by Virlo"
+ },
+ {
+  "handle": "felicia_fit",
+  "app": "fitness apps",
+  "category": "fitness",
+  "type": "creator",
+  "confidence": "low",
+  "source": "https://virlo.ai/resources/app-ugc-creators",
+  "why": "Micro-creator tracked by Virlo"
+ },
+ {
+  "handle": "duolingo",
+  "app": "Duolingo",
+  "category": "language",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "Mascot-led, creator-style chaotic posts"
+ },
+ {
+  "handle": "noom",
+  "app": "Noom",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Weight loss app"
+ },
+ {
+  "handle": "fabulous",
+  "app": "Fabulous",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Habit app"
+ },
+ {
+  "handle": "fitbod",
+  "app": "Fitbod",
+  "category": "fitness",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "Workout app, creator UGC"
+ },
+ {
+  "handle": "cronometer",
+  "app": "Cronometer",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Nutrition app"
+ },
+ {
+  "handle": "yazio",
+  "app": "Yazio",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Calorie app, UGC ads"
+ },
+ {
+  "handle": "lifesum",
+  "app": "Lifesum",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Nutrition"
+ },
+ {
+  "handle": "simple.app",
+  "app": "Simple",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Fasting app"
+ },
+ {
+  "handle": "zerofasting",
+  "app": "Zero",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Fasting"
+ },
+ {
+  "handle": "feeld",
+  "app": "Feeld",
+  "category": "dating",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Dating"
+ },
+ {
+  "handle": "hily",
+  "app": "Hily",
+  "category": "dating",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Dating UGC style"
+ },
+ {
+  "handle": "gasapp",
+  "app": "Gas",
+  "category": "social",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Teen poll app"
+ },
+ {
+  "handle": "fizz",
+  "app": "Fizz",
+  "category": "social",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "College social app"
+ },
+ {
+  "handle": "yubo",
+  "app": "Yubo",
+  "category": "social",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Gen Z social"
+ },
+ {
+  "handle": "lemon8_us",
+  "app": "Lemon8",
+  "category": "social",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Lemon8"
+ },
+ {
+  "handle": "splitwise",
+  "app": "Splitwise",
+  "category": "finance",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Expense splitting"
+ },
+ {
+  "handle": "rocketmoney",
+  "app": "Rocket Money",
+  "category": "finance",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Finance UGC"
+ },
+ {
+  "handle": "copilotmoney",
+  "app": "Copilot",
+  "category": "finance",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Finance app"
+ },
+ {
+  "handle": "monarchmoney",
+  "app": "Monarch",
+  "category": "finance",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Finance"
+ },
+ {
+  "handle": "acorns",
+  "app": "Acorns",
+  "category": "finance",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Investing"
+ },
+ {
+  "handle": "ynab",
+  "app": "YNAB",
+  "category": "finance",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Budgeting"
+ },
+ {
+  "handle": "quizlet",
+  "app": "Quizlet",
+  "category": "education",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Study"
+ },
+ {
+  "handle": "gauthmath",
+  "app": "Gauth",
+  "category": "education",
+  "type": "official",
+  "confidence": "medium",
+  "source": "model knowledge (unverified)",
+  "why": "AI homework helper, creator-style ads"
+ },
+ {
+  "handle": "photomath",
+  "app": "Photomath",
+  "category": "education",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Math solver"
+ },
+ {
+  "handle": "brainly",
+  "app": "Brainly",
+  "category": "education",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Study"
+ },
+ {
+  "handle": "studyfetch",
+  "app": "StudyFetch",
+  "category": "education",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "AI study"
+ },
+ {
+  "handle": "knowunity",
+  "app": "Knowunity",
+  "category": "education",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Study"
+ },
+ {
+  "handle": "mimo.app",
+  "app": "Mimo",
+  "category": "education",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Coding learning"
+ },
+ {
+  "handle": "babbel",
+  "app": "Babbel",
+  "category": "language",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Language"
+ },
+ {
+  "handle": "busuu",
+  "app": "Busuu",
+  "category": "language",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Language"
+ },
+ {
+  "handle": "praktika.ai",
+  "app": "Praktika",
+  "category": "language",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "AI tutor"
+ },
+ {
+  "handle": "hellotalk",
+  "app": "HelloTalk",
+  "category": "language",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Language exchange"
+ },
+ {
+  "handle": "simplehabit",
+  "app": "Simple Habit",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Meditation"
+ },
+ {
+  "handle": "bearable.app",
+  "app": "Bearable",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Symptom tracker"
+ },
+ {
+  "handle": "sleepcycle",
+  "app": "Sleep Cycle",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Sleep"
+ },
+ {
+  "handle": "shine.app",
+  "app": "Shine",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Self care"
+ },
+ {
+  "handle": "daylio",
+  "app": "Daylio",
+  "category": "health",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Mood tracker"
+ },
+ {
+  "handle": "todoist",
+  "app": "Todoist",
+  "category": "productivity",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Productivity"
+ },
+ {
+  "handle": "ticktick",
+  "app": "TickTick",
+  "category": "productivity",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Productivity"
+ },
+ {
+  "handle": "forestapp",
+  "app": "Forest",
+  "category": "productivity",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Focus"
+ },
+ {
+  "handle": "facetune",
+  "app": "Facetune",
+  "category": "photo",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Photo editing"
+ },
+ {
+  "handle": "remini",
+  "app": "Remini",
+  "category": "photo",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "AI photo"
+ },
+ {
+  "handle": "picsart",
+  "app": "Picsart",
+  "category": "photo",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Photo"
+ },
+ {
+  "handle": "lensa",
+  "app": "Lensa",
+  "category": "photo",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "AI photo"
+ },
+ {
+  "handle": "prequel.app",
+  "app": "Prequel",
+  "category": "photo",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Photo"
+ },
+ {
+  "handle": "youcam",
+  "app": "YouCam",
+  "category": "photo",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Photo/beauty"
+ },
+ {
+  "handle": "hallow",
+  "app": "Hallow",
+  "category": "faith",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Catholic prayer app"
+ },
+ {
+  "handle": "glorify.app",
+  "app": "Glorify",
+  "category": "faith",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Faith"
+ },
+ {
+  "handle": "pray.com",
+  "app": "Pray.com",
+  "category": "faith",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Faith"
+ },
+ {
+  "handle": "youversion",
+  "app": "YouVersion",
+  "category": "faith",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Bible app"
+ },
+ {
+  "handle": "khanacademykids",
+  "app": "Khan Academy Kids",
+  "category": "kids",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Kids"
+ },
+ {
+  "handle": "blockblast",
+  "app": "Block Blast",
+  "category": "games",
+  "type": "official",
+  "confidence": "low",
+  "source": "model knowledge (unverified)",
+  "why": "Mobile game"
+ }
+]
