@@ -26,7 +26,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <Link prefetch={false} href="/">Mehdi Khoudali</Link>
       <div>
-        <a href="mailto:mehdikhoudalpro@gmail.com">Say hello</a>
+        <a href="mailto:mehdikhoudalicontact@gmail.com">Say hello</a>
         <a href="https://github.com/MehdiKhoudali" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://x.com/mehdi_khoudali" target="_blank" rel="noopener noreferrer">X</a>
         <a href="https://www.instagram.com/mehdi_khoudali/" target="_blank" rel="noopener noreferrer">Instagram</a>
