@@ -5,7 +5,6 @@ import { SiteFooter } from "@/components/site-chrome";
 import styles from "./home.module.css";
 
 const selectedWork = [
-  { name: "Kitt Medical", href: "/experience/kitt-medical", description: "The platform UK schools and venues use to manage emergency allergy kits and staff training." },
   { name: "Wumbles", href: "/mobile-apps#wumbles", description: "Conversation cards for couples, friends and family, now on iPhone." },
   { name: "Ryvalise", href: "/experience/ryvalise", description: "Competitive intelligence that turns competitor changes into useful briefs." },
   { name: "Wandwick", href: "/mobile-apps#wandwick", description: "Short, true stories from history, science and culture. Live on the App Store." },

@@ -31,63 +31,6 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    slug: "kitt-medical",
-    role: "Full Stack Software Engineer",
-    company: "Kitt Medical",
-    location: "UK",
-    date: "August 2025",
-    category: "Client work / Healthcare SaaS",
-    summary:
-      "Full-stack engineering for Kitt Medical, the UK platform schools and venues use to manage their emergency allergy kits and staff training.",
-    problem: [
-      "Schools and venues that keep emergency adrenaline pens need every kit in date, staff trained to use them, and a record of that training.",
-      "Kitt Medical supplies the kits and the software around them, so venue administrators can manage kits, staff, training records and certificates in one place.",
-    ],
-    descriptionTitle: "What I built",
-    description: [
-      "I work across the whole product: the Next.js frontend, the Node.js, Express and TypeScript backend on MySQL with TypeORM, and the integrations that connect it to the rest of the business.",
-      "That covers venue administration, staff training, training records, certificates and reminders, plus a team dashboard for medication restocking, scheduled jobs and internal customer tooling.",
-      "The platform syncs with Monday.com, connects to Typeform, sends transactional emails and reminders through MailerSend, and handles Meta Ads and Google Ads attribution.",
-      "Production data changes run as scripts that dry-run first, take a backup and can be undone. Every release is tested on staging before it reaches production.",
-    ],
-    highlights: [
-      "Venue administration, staff training, training records and certificates",
-      "Automated reminders and MailerSend transactional emails",
-      "Medication-restocking dashboard for the operations team",
-      "Monday.com sync and Typeform integrations",
-      "Meta Ads and Google Ads attribution",
-      "Scheduled jobs and customer support tooling",
-      "Dry-run-first data scripts with backups and undo",
-      "Releases tested on staging before production",
-    ],
-    techStack: [
-      "Next.js",
-      "TypeScript",
-      "Node.js",
-      "Express.js",
-      "MySQL",
-      "TypeORM",
-      "Tailwind CSS",
-      "Vercel",
-      "Krystal Server",
-      "GitHub Actions",
-      "Monday API",
-      "Typeform API",
-      "MailerSend",
-      "Meta Ads",
-      "Google Ads",
-    ],
-    gallery: [
-      {
-        src: "/experience/kitt-medical/todo-dashboard.png",
-        label: "Kitt Medical task dashboard for medication restocking",
-        width: 1915,
-        height: 874,
-        browserLabel: "Kitt Medical / Team dashboard",
-      },
-    ],
-  },
-  {
     slug: "ryvalise",
     liveUrl: "https://ryvalise.com",
     role: "Founder",
